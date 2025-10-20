@@ -237,9 +237,9 @@ Supported Chains:       6+ (AVAX, BEAM, SOL, STRK, BTC, + more)
 
 ##  Contact
 
-**Business Inquiries:** team@sparrowfinance.xyz  
-**Investment Inquiries:** investors@sparrowfinance.xyz  
-**Technical Support:** support@sparrowfinance.xyz
+**Business Inquiries:** info@sparrowfinance.xyz  
+**Investment Inquiries:** info@sparrowfinance.xyz  
+**Technical Support:** dev@sparrowfinance.xyz
 
 ---
 
